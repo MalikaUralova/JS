@@ -10,7 +10,7 @@
   "license": "ISC",
   "author": "Malika Uralova",
   "type": "module",
-  "main": "index.js",
+  "main": "index.js", 
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   }
