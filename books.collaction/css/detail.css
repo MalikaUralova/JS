@@ -7,7 +7,7 @@
 
 body {
     background: #f5f6fa;
-    /* color: #1a1a1a;
+    color: #1a1a1a;
 }
 
 .container {
@@ -27,7 +27,7 @@ body {
     margin-bottom: 30px;
 }
 
-.navbar__mark { */
+.navbar__mark {
     font-size: 20px;
     font-weight: 700;
     color: #2563eb;
