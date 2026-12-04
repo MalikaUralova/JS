@@ -6,7 +6,7 @@ const data = [
         price: 200,
         salePrice: 180,
         rating: 5,
-        image: "https://covers.openlibrary.org/b/isbn/9780735211292-L.jpg"
+        image: "https://covers.openlibrary.org/b/isbn/9780735211292-L.jp+g"
     },
     {
         id: 2,
@@ -69,6 +69,6 @@ const data = [
         price: 140,
         salePrice: 115,
         rating: 4,
-        image: "https://covers.openlibrary.org/b/isbn/9781577314806-L.jpg"t
+        image: "https://covers.openlibrary.org/b/isbn/9781577314806-L.jpg"
     }
 ];
