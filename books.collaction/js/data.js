@@ -2,15 +2,15 @@ const data = [
     {
         id: 1,
         title: "Atom Odatlar",
-    //     description: "Mayda o'zgarishlar orqali hayotingizda qanday qilib ulkan natijalarga erishish mumkinligi haqida.",
-    //     price: 200,
-    //     salePrice: 180,
-    //     rating: 5,
-    //     image: "https://covers.openlibrary.org/b/isbn/9780735211292-L.jp+g"
-    // },
-    // {
-    //     id: 2,
-    //     title: "Psixologiya sirlari",
+        description: "Mayda o'zgarishlar orqali hayotingizda qanday qilib ulkan natijalarga erishish mumkinligi haqida.",
+        price: 200,
+        salePrice: 180,
+        rating: 5,
+        image: "https://covers.openlibrary.org/b/isbn/9780735211292-L.jp+g"
+    },
+    {
+        id: 2,
+        title: "Psixologiya sirlari",
         description: "Inson psixologiyasi va qaror qabul qilish jarayonining eng qiziqarli mexanizmlari.",
         price: 150,
         salePrice: 120,
