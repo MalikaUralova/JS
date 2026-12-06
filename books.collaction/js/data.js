@@ -35,8 +35,6 @@ const data = [
         rating: 4,
         image: "https://covers.openlibrary.org/b/isbn/9780857197689-L.jpg"
     },
-
-
     {
         id: 5,
         title: "Vaqt Boshqaruvi",
