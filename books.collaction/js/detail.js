@@ -1,30 +1,31 @@
 const params = new URLSearchParams(window.location.search)
-const id = Number(params.get("id"))
+// const id = Number(params.get("id"))
 
-const book = data.find(item => item.id === id)
+// const book = data.find(item => item.id === id)
 
-const img = document.querySelector(".book-detail__img")
-const title = document.querySelector(".book-detail__title")
-const starsEl = document.querySelector(".stars")
-const ratingValue = document.querySelector(".book-detail__rating-value")
-const description = document.querySelector(".book-detail__description")
-const tabDesc = document.querySelector(".book-tabs__desc")
-const salePrice = document.querySelector(".book-detail__sale-price")
-const price = document.querySelector(".book-detail__price")
-const discountTag = document.querySelector(".book-detail__discount-tag")
-const breadcrumbCurrent = document.querySelector(".breadcrumb__current")
-const buyBtn = document.getElementById("detailBuyBtn")
-const qtyValue = document.getElementById("qtyValue")
-const qtyMinus = document.getElementById("qtyMinus")
-const qtyPlus = document.getElementById("qtyPlus")
-const relatedList = document.getElementById("relatedList")
+// const img = document.querySelector(".book-detail__img")
+// const title = document.querySelector(".book-detail__title")
+// const starsEl = document.querySelector(".stars")
+// const ratingValue = document.querySelector(".book-detail__rating-value")
+// const description = document.querySelector(".book-detail__description")
+// const tabDesc = document.querySelector(".book-tabs__desc")
+// const salePrice = document.querySelector(".book-detail__sale-price")
+// const price = document.querySelector(".book-detail__price")
+// const discountTag = document.querySelector(".book-detail__discount-tag")
+// const breadcrumbCurrent = document.querySelector(".breadcrumb__current")
+// const buyBtn = document.getElementById("detailBuyBtn")
+// const qtyValue = document.getElementById("qtyValue")
+// const qtyMinus = document.getElementById("qtyMinus")
+// const qtyPlus = document.getElementById("qtyPlus")
+// const relatedList = document.getElementById("relatedList")
 
 let quantity = 1
 
 function renderStars(rating) {
     const full = "★".repeat(rating)
     const empty = "☆".repeat(5 - rating)
-    return full + empty
+    return full + 
+
 }
 
 if (book) {
