@@ -19,6 +19,7 @@ const qtyMinus = document.getElementById("qtyMinus")
 const qtyPlus = document.getElementById("qtyPlus")
 const relatedList = document.getElementById("relatedList")
 
+
 let quantity = 1
 function renderStars(rating) {
     const full = "★".repeat(rating)
