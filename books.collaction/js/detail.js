@@ -20,7 +20,6 @@ const params = new URLSearchParams(window.location.search)
 // const relatedList = document.getElementById("relatedList")
 
 let quantity = 1
-
 function renderStars(rating) {
     const full = "★".repeat(rating)
     const empty = "☆".repeat(5 - rating)
