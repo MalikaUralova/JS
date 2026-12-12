@@ -1177,15 +1177,15 @@
 
 
 
+
+
+
 11-misol
 let arr = [];
 arr .shift("safina")
 arr .unshift("mahliyo")
 arr .unshift("malika")
 console.log(arr);
-
-
-
 
 //12-misol
 // let num = 1;
@@ -2690,14 +2690,14 @@ console.log(arr);
 
 
 
-// function User(name,age) {
-//     this.name = name,
-//     this.age = age
-// }
-// const user1 = new User("oysha", 16)
-// const user2 = new User("asalxon", 29)
-// console.log(user1);
-// console.log(user2);
+function User(name,age) {
+    this.name = name,
+    this.age = age
+}
+const user1 = new User("oysha", 16)
+const user2 = new User("asalxon", 29)
+console.log(user1);
+console.log(user2);
 
 
 
