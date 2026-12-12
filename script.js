@@ -1177,20 +1177,20 @@
 
 
 
-//11-misol
-// let arr = [];
-// arr .shift("safina")
-// arr .unshift("mahliyo")
-// arr .unshift("malika")
-// console.log(arr);
+11-misol
+let arr = [];
+arr .shift("safina")
+arr .unshift("mahliyo")
+arr .unshift("malika")
+console.log(arr);
 
 
 
 
-12-misol
-let num = 1;
-console.log(Array.isArray(num));
-console.log(num);
+//12-misol
+// let num = 1;
+// console.log(Array.isArray(num));
+// console.log(num);
 
 
 
