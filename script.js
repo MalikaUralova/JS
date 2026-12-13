@@ -2690,14 +2690,14 @@ console.log(arr);
 
 
 
-function User(name,age) {
-    this.name = name,
-    this.age = age
-}
-const user1 = new User("oysha", 16)
-const user2 = new User("asalxon", 29)
-console.log(user1);
-console.log(user2);
+// function User(name,age) {
+//     this.name = name,
+//     this.age = age
+// }
+// const user1 = new User("oysha", 16)
+// const user2 = new User("asalxon", 29)
+// console.log(user1);
+// console.log(user2);
 
 
 
