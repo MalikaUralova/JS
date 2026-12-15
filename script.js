@@ -1620,7 +1620,7 @@ console.log(arr);
 //     count = 0
 // }
 
-lo
+
 // console.log(arr);
 // let totalScore = 0
 // arr.map((item) => {
